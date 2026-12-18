@@ -6,4 +6,4 @@ related_posts: false
 ---
 
 Presentation at the [Dynenvie](https://maiage.inrae.fr/dynenvie) team seminar about multimodal variational autoencoders. 
-See the [slides](https://{agathe-senellart-webpage}.github.io/assets/pdf/maiage_14122026.pdf)!
+See the [slides](https://agathe-senellart-webpage.github.io/assets/pdf/maiage_14122026.pdf)!
